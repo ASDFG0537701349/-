@@ -1,4 +1,16 @@
+# Python legacy
 .venv/
 __pycache__/
 *.pyc
+
+# macOS
 .DS_Store
+
+# Compose/Gradle build
+compose-desktop/.gradle/
+compose-desktop/build/
+compose-desktop/.kotlin/
+
+# IDE
+.idea/
+*.iml
