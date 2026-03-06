@@ -111,8 +111,8 @@ private fun App() {
     var audioQuality by remember { mutableStateOf(prefs.audioQuality) }
     var audioFormat by remember { mutableStateOf(prefs.audioFormat) }
     var separatePlaylistFolder by remember { mutableStateOf(prefs.separatePlaylistFolder) }
-    var exactTitle by remember { mutableStateOf(prefs.exactTitle) }
-    var embedCover by remember { mutableStateOf(prefs.embedCover) }
+    var exactTitle by remember { mutableStateOf(true) }
+    var embedCover by remember { mutableStateOf(true) }
     var embedMetadata by remember { mutableStateOf(prefs.embedMetadata) }
     var archive by remember { mutableStateOf(prefs.archive) }
     var useAccelerator by remember { mutableStateOf(prefs.useAccelerator) }
@@ -147,8 +147,8 @@ private fun App() {
             audioQuality = audioQuality,
             audioFormat = audioFormat,
             separatePlaylistFolder = separatePlaylistFolder,
-            exactTitle = exactTitle,
-            embedCover = embedCover,
+            exactTitle = true,
+            embedCover = true,
             embedMetadata = embedMetadata,
             archive = archive,
             useAccelerator = useAccelerator,
@@ -297,14 +297,10 @@ private fun App() {
                     }
 
                     Row(verticalAlignment = Alignment.CenterVertically) {
-                        Checkbox(checked = exactTitle, onCheckedChange = { exactTitle = it })
-                        Text("שם שיר מדויק")
-                        Spacer(Modifier.width(10.dp))
                         Checkbox(checked = embedMetadata, onCheckedChange = { embedMetadata = it })
                         Text("Embed metadata")
                         Spacer(Modifier.width(10.dp))
-                        Checkbox(checked = embedCover, onCheckedChange = { embedCover = it })
-                        Text("תמונת עטיפה")
+                        Text("שם שיר מדויק + תמונת עטיפה: קבוע")
                     }
                 }
             }

@@ -51,3 +51,4 @@ rm -rf .gradle build
 
 - `compose-desktop/build.gradle.kts`
 - `compose-desktop/src/main/kotlin/Main.kt`
+- `GUIDE_HE.md` (מדריך מלא בעברית)
